@@ -1,3 +1,8 @@
+## 対象
+- M1 Mac
+
+
+
 ## 手順
 1. OS シャットダウン
 2. 電源ボタンを長押し（Loading startup options… が表示されたら離してOK）

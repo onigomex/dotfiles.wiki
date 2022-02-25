@@ -120,3 +120,11 @@
 
 ### MacVim
 - スクロールバーを非表示にする: `:set guioptions=`
+
+
+### Desktop Icons
+- Desktop コンテキストメニュー > Show View Options
+- Icon size: 20 x 20
+- Grid spacing: max
+- Text size: 10
+- Label position: Right

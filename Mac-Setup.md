@@ -56,7 +56,7 @@
 
 
 ### DuckDuckGo
-- 外観: Black
+- 外観: White
 - フォントサイズ: 小
 - 自動読み込み: ON
 

@@ -124,7 +124,18 @@
 
 ### Desktop Icons
 - Desktop コンテキストメニュー > Show View Options
+- Sort By: Name
 - Icon size: 20 x 20
 - Grid spacing: max
 - Text size: 10
 - Label position: Right
+
+
+### Screen Shot
+```
+% _screenshotdir='~/Desktop/_ScreenShot/'
+% mkdir -p $_screenshotdir
+% defaults write com.apple.screencapture location $_screenshotdir
+% defaults write com.apple.screencapture name ""
+% killall SystemUIServer
+```

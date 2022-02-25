@@ -53,6 +53,7 @@
 
 ### 1Password
 - 1Password にログインする。
+- アイコンのコンテキストメニュー > セキュリティ > 1Password を自動的にロックする。のチェックを外す。
 
 
 ### DuckDuckGo

@@ -139,3 +139,18 @@
 % defaults write com.apple.screencapture name ""
 % killall SystemUIServer
 ```
+
+
+
+## セットアップ: dotfiles 更新環境
+```
+% ssh-add-keys
+% ghq git@github.com:onigiri10co/dotfiles.git
+% repo
+% pwd      
+/Users/h20220224/src/github.com/onigiri10co/dotfiles
+% git fetch; git branch -a
+% git checkout images
+% git checkout todo
+% git checkout main
+```

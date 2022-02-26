@@ -142,6 +142,14 @@
 ```
 
 
+### ログイン: Apple ID 
+- iCloud > Apps on this Mac using iCloud:
+    - Reminders
+    - Notes
+    - Safari
+    - Find My Mac
+
+
 
 ## セットアップ: dotfiles 更新環境
 ```

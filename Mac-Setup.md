@@ -150,6 +150,11 @@
     - Find My Mac
 
 
+### Zoom
+- Accessibility > Zoom
+    - Use scroll gesture with modifier keys to zoom: ^Control
+
+
 
 ## セットアップ: dotfiles 更新環境
 ```
@@ -157,7 +162,7 @@
 % ghq git@github.com:onigiri10co/dotfiles.git
 % repo
 % pwd      
-/Users/h20220224/src/github.com/onigiri10co/dotfiles
+/Users/USER_NAME/src/github.com/onigiri10co/dotfiles
 % git fetch; git branch -a
 % git checkout images
 % git checkout todo

@@ -3,11 +3,10 @@
 - Safari を起動して、[github.com/onigiri10co/dotfiles](https://github.com/onigiri10co/dotfiles) にアクセスする。
 - README の以下を実施する。
   - Installation の URL をコピーして、Terminal で実行する。
-  - ※初回は、Xcode のインストールで処理が終了するので、その後、以下を実行後にもう一度実行する。 
+  - ※ 初回は、Xcode のインストールで処理が終了するので、その後、以下を実行後にもう一度実行する。 
   - NOTE:sudo password を実施する。
   - NOTE:for Applec Silicon Mac を実施する。
-  - ※インストールするロールを指定する場合は、"Only specified ROLES" の手順を実行する。
-      - refs. [ジョブマシン用ロールリスト](https://github.com/onigiri10co/dotfiles/wiki/%E3%82%B8%E3%83%A7%E3%83%96%E3%83%9E%E3%82%B7%E3%83%B3%E7%94%A8%E3%83%AD%E3%83%BC%E3%83%AB%E3%83%AA%E3%82%B9%E3%83%88)
+  - ※ [仕事用マシンをセットアップする場合](https://github.com/onigiri10co/dotfiles/wiki/For-WORK)
 
 
 

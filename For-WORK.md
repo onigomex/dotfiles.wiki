@@ -1,19 +1,13 @@
 ## 仕事用マシンのセットアップ手順
-forwork ブランチを使用してインストールする。  
-※ ジョブマシン用ロールリスト（後述）を用いてインストールしても、依存関係まで考慮されていなければインストールエラーとなるため。
-
-```
-export DOTF_BRANCH="forwork"
-curl -fsSL https://raw.githubusercontent.com/onigiri10co/dotfiles/${DOTF_BRANCH}/install.sh | zsh
-```
-
-
-### ジョブマシン用ロールリスト
 ```
 % export DOTF_ROLES_FILE=`pwd`/roles.txt
 % vim $DOTF_ROLES_FILE
 % cat $DOTF_ROLES_FILE
-# dropbox
+asdf
+awscli
+#awscli-setup
+#dropbox
+efm-langserver
 fzf
 gh
 ghq
@@ -31,11 +25,20 @@ macos-spotlight
 macos-terminal
 macvim
 memo
+#memo-setup
 node
+obsidian
+pipx
+poetry
+pyenv
+python
 ripgrep
 ssh
+#ssh-setup
 tig
 tmux
+tree
 vim
 zsh
+% curl -fsSL https://raw.githubusercontent.com/onigomex/dotfiles/HEAD/install.sh | zsh
 ```

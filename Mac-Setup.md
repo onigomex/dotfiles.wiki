@@ -154,14 +154,18 @@
     - Use scroll gesture with modifier keys to zoom: ^Control
 
 
+### Gyazo
+https://gyazo.com/download より Gyazo をダウンロードし、インストールする。
+
+
 
 ## セットアップ: dotfiles 更新環境
 ```
 % ssh-add-keys
-% ghq git@github.com:onigiri10co/dotfiles.git
+% ghq git@github.com:onigomex/dotfiles.git
 % repo
 % pwd      
-/Users/USER_NAME/src/github.com/onigiri10co/dotfiles
+/Users/USER_NAME/src/github.com/onigomex/dotfiles
 % git fetch; git branch -a
 % git checkout images
 % git checkout todo

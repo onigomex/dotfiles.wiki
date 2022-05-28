@@ -155,11 +155,11 @@
 
 
 ### Gyazo
-https://gyazo.com/download より Gyazo をダウンロードし、インストールする。
+- https://gyazo.com/download より Gyazo をダウンロードし、インストールする。
 
 
 ### cheat
-See: https://github.com/onigomex/dotfiles/blob/main/roles/cheat/README.md#installation
+- See: https://github.com/onigomex/dotfiles/blob/main/roles/cheat/README.md#installation
 
 
 

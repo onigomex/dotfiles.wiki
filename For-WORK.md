@@ -1,13 +1,17 @@
 ## 仕事用マシンのセットアップ手順
 ```
 % export DOTF_ROLES_FILE=`pwd`/roles.txt
-% vim $DOTF_ROLES_FILE
-% cat $DOTF_ROLES_FILE
+% cat << EOF > $DOTF_ROLES_FILE
 asdf
+aws-nuke
 awscli
 #awscli-setup
+cheat
+csview
+docker
 #dropbox
 efm-langserver
+ffmpeg
 fzf
 gh
 ghq
@@ -18,6 +22,8 @@ google-chrome
 google-japanese-ime
 hammerspoon
 homebrew
+kubernetes
+licecap
 maccy
 macos-dock
 macos-keyboard
@@ -32,6 +38,7 @@ pipx
 poetry
 pyenv
 python
+rancher-desktop
 ripgrep
 ssh
 #ssh-setup
@@ -39,6 +46,16 @@ tig
 tmux
 tree
 vim
+wezterm
 zsh
+EOF
 % curl -fsSL https://raw.githubusercontent.com/onigomex/dotfiles/HEAD/install.sh | zsh
+```
+
+
+### List roles 
+```
+% pwd
+/Users/USER/src/github.com/onigomex/dotfiles
+% ls roles | tr ' ' '\r' 
 ```

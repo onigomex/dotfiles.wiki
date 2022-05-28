@@ -158,6 +158,10 @@
 https://gyazo.com/download より Gyazo をダウンロードし、インストールする。
 
 
+### cheat
+See: https://github.com/onigomex/dotfiles/blob/main/roles/cheat/README.md#installation
+
+
 
 ## セットアップ: dotfiles 更新環境
 ```
@@ -168,6 +172,5 @@ https://gyazo.com/download より Gyazo をダウンロードし、インスト�
 /Users/USER_NAME/src/github.com/onigomex/dotfiles
 % git fetch; git branch -a
 % git checkout images
-% git checkout todo
 % git checkout main
 ```

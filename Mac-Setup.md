@@ -173,7 +173,7 @@
 ## セットアップ: dotfiles 更新環境
 ```
 % ssh-add-keys
-% ghq git@github.com:onigomex/dotfiles.git
+% ghq get git@github.com:onigomex/dotfiles.git
 % repo
 % pwd
 /Users/USER_NAME/src/github.com/onigomex/dotfiles

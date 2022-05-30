@@ -165,8 +165,7 @@
 - See: https://github.com/onigomex/dotfiles/blob/main/roles/cheat/README.md#installation
 
 
-
-## セットアップ: dotfiles 更新環境
+### dotfiles 更新環境
 ```
 % ssh-add-keys
 % ghq get git@github.com:onigomex/dotfiles.git
@@ -176,4 +175,14 @@
 % git fetch; git branch -a
 % git checkout images
 % git checkout main
+```
+
+
+### gh
+```
+% gh auth login
+? What account do you want to log into? GitHub.com
+? What is your preferred protocol for Git operations? HTTPS
+? Authenticate Git with your GitHub credentials? Yes
+? How would you like to authenticate GitHub CLI? Login with a web browser
 ```

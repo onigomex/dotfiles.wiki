@@ -22,6 +22,7 @@ gnu-cmds
 go
 google-chrome
 google-japanese-ime
+#gyazo
 hammerspoon
 homebrew
 kubernetes

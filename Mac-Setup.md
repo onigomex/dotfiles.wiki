@@ -161,10 +161,6 @@
     - Use scroll gesture with modifier keys to zoom: ^Control
 
 
-### Gyazo
-- https://gyazo.com/download より Gyazo をダウンロードし、インストールする。
-
-
 ### cheat
 - See: https://github.com/onigomex/dotfiles/blob/main/roles/cheat/README.md#installation
 

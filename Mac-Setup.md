@@ -119,10 +119,6 @@
 - プラグインインストール: % vim +PlugInstall
 
 
-### MacVim
-- スクロールバーを非表示にする: `:set guioptions=`
-
-
 ### Desktop Icons
 - Desktop コンテキストメニュー > Show View Options
 - Sort By: Name

@@ -10,6 +10,7 @@ awscli
 #awscli-setup
 cheat
 csview
+direnv
 docker
 #dropbox
 efm-langserver

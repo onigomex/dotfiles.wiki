@@ -134,7 +134,7 @@
 
 ### Screen Shot
 ```
-% _screenshotdir='~/Desktop/_ScreenShot/'
+% _screenshotdir="$HOME/Desktop/_ScreenShot"
 % mkdir -p $_screenshotdir
 % defaults write com.apple.screencapture location $_screenshotdir
 % defaults write com.apple.screencapture name ""

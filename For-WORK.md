@@ -2,6 +2,8 @@
 ```
 % export DOTF_ROLES_FILE=`pwd`/roles.txt
 % cat << EOF > $DOTF_ROLES_FILE
+homebrew
+zsh
 asdf
 aws-nuke
 awscli
@@ -47,7 +49,6 @@ tmux
 tree
 vim
 wezterm
-zsh
 EOF
 % curl -fsSL https://raw.githubusercontent.com/onigomex/dotfiles/HEAD/install.sh | zsh
 ```

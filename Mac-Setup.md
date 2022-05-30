@@ -1,12 +1,12 @@
 ## インストール
 - Terminal を起動する。
-- Safari を起動して、[github.com/onigiri10co/dotfiles](https://github.com/onigiri10co/dotfiles) にアクセスする。
+- Safari を起動して、[github.com/onigomex/dotfiles](https://github.com/onigomex/dotfiles) にアクセスする。
 - README の以下を実施する。
   - Installation の URL をコピーして、Terminal で実行する。
   - ※ 初回は、Xcode のインストールで処理が終了するので、その後、以下を実行後にもう一度実行する。 
   - NOTE:sudo password を実施する。
   - NOTE:for Applec Silicon Mac を実施する。
-  - ※ [仕事用マシンをセットアップする場合](https://github.com/onigiri10co/dotfiles/wiki/For-WORK)
+  - ※ [仕事用マシンをセットアップする場合](https://github.com/onigomex/dotfiles/wiki/For-WORK)
 
 
 
@@ -141,12 +141,18 @@
 ```
 
 
-### ログイン: Apple ID 
-- iCloud > Apps on this Mac using iCloud:
+### Apple ID > iCloud
+- Apps on this Mac using iCloud:
+    - iCloud Drive
+        - Automator.app
+        - Obsidian.app
+        - System Preferences.app
     - Reminders
     - Notes
     - Safari
     - Find My Mac
+- Optimize Mac Storage: OFF
+    - => .icloud 拡張子ファイルを作成させないため
 
 
 ### Zoom
@@ -168,7 +174,7 @@
 % ssh-add-keys
 % ghq git@github.com:onigomex/dotfiles.git
 % repo
-% pwd      
+% pwd
 /Users/USER_NAME/src/github.com/onigomex/dotfiles
 % git fetch; git branch -a
 % git checkout images

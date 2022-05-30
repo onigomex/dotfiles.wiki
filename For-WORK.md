@@ -31,7 +31,7 @@ macos-dock
 macos-keyboard
 macos-spotlight
 macos-terminal
-macvim
+#macvim
 memo
 #memo-setup
 node

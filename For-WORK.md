@@ -26,6 +26,7 @@ google-japanese-ime
 #gyazo
 hammerspoon
 homebrew
+jq
 kubernetes
 licecap
 maccy

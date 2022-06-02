@@ -45,8 +45,10 @@ pyenv
 python
 rancher-desktop
 ripgrep
+ruby
 ssh
 #ssh-setup
+terraform
 tig
 tmux
 tree

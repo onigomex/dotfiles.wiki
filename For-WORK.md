@@ -10,10 +10,13 @@ awscli
 #awscli-setup
 cheat
 csview
+delta
 direnv
 docker
+dog
 #dropbox
 efm-langserver
+fd
 ffmpeg
 fzf
 gh
@@ -23,6 +26,7 @@ gnu-cmds
 go
 google-chrome
 google-japanese-ime
+gron
 #gyazo
 hammerspoon
 homebrew
@@ -54,6 +58,7 @@ tmux
 tree
 vim
 wezterm
+zoxide
 EOF
 % curl -fsSL https://raw.githubusercontent.com/onigomex/dotfiles/HEAD/install.sh | zsh
 ```

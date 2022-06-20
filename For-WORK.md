@@ -22,6 +22,7 @@ fzf
 gh
 ghq
 git
+github-actions
 gnu-cmds
 go
 google-chrome

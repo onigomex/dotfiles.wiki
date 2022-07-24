@@ -58,6 +58,7 @@ tig
 tmux
 tree
 vim
+vscode
 wezterm
 zoxide
 EOF

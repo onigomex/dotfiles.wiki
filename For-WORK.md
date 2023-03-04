@@ -8,6 +8,7 @@ asdf
 aws-nuke
 awscli
 #awscli-setup
+#brave
 cheat
 csview
 delta

@@ -1,5 +1,10 @@
 ## 仕事用マシンのセットアップ手順
 ```
+# Configuration/rolesgit: https://github.com/onigomex/dotfiles#rolesgit
+% export GIT_USERNAME=foo
+% export GIT_EMAIL=bar@baz.com
+
+# Install dotfiles
 % export DOTF_ROLES_FILE=`pwd`/roles.txt
 % cat << EOF > $DOTF_ROLES_FILE
 homebrew

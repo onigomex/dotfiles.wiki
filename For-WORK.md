@@ -31,7 +31,7 @@ git
 github-actions
 gnu-cmds
 go
-google-chrome
+#google-chrome
 google-japanese-ime
 gron
 #gyazo

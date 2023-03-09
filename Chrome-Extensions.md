@@ -1,7 +1,5 @@
 ## 検討中
 - [GhostText](https://chrome.google.com/webstore/detail/ghosttext/godiecgffnchndlihlpaajjcplehddca)
-- [wasavi](https://chrome.google.com/webstore/detail/wasavi/dgogifpkoilgiofhhhodbodcfgomelhe)
-- [vim-scroll](https://chrome.google.com/webstore/detail/vim-scroll/cdfcbpndhmollmcmlehepbodcleebfen)
 
 ## スタメン
 - [1Password – Password Manager](https://chrome.google.com/webstore/detail/1password-%E2%80%93-password-mana/aeblfdkhhhdcdjpifhhbdiojplfjncoa)

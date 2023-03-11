@@ -1,9 +1,18 @@
-## Chrome ShortCutKey
+## Keyboard shortcuts
 - Vimium C
-  - Cmd + Shift + H: 左タブへ移動
-  - Cmd + Shift + L: 右タブへ移動
+  - Go one tab left: Cmd + Shift + H
+  - Go one tab right: Cmd + Shift + L
 - Full Screen for Google Tasks
-
+  - Activate the extension: Cmd + H
+- Google Keep Chrome 拡張機能
+  - Activate the extension: Cmd + K
+- Copy as Markdown
+  - current tab: [title](url): Alt + Shift + M
+- はてなブックマーク ブックマーク機能
+  - Activate the extension: Alt + Cmd + B
+- Gyazo - Share new screenshots. Instantly.
+  - Activate the extension: Alt + Shift + G
+ 
 
 ## スタメン
 - [1Password – Password Manager](https://chrome.google.com/webstore/detail/1password-%E2%80%93-password-mana/aeblfdkhhhdcdjpifhhbdiojplfjncoa)
@@ -38,7 +47,7 @@
 - [Scrapbox List Marker](https://chrome.google.com/webstore/detail/scrapbox-list-marker/blogedecchmdohakakhmboefiiendbec)
 - [Markdown Preview Plus](https://chrome.google.com/webstore/detail/markdown-preview-plus/febilkbfcbhebfnokafefeacimjdckgl)
 - [Twitter Bookmarks Search](https://chrome.google.com/webstore/detail/twitter-bookmarks-search/flkokionhgagpmnhlngldhbfnblmenen)
-- [Google Keep Chrome 拡張機能 - Chrome ウェブストア](https://chrome.google.com/webstore/detail/google-keep-chrome-extens/lpcaedmchfhocbbapmcbpinfpgnhiddi)
+- [Google Keep Chrome 拡張機能](https://chrome.google.com/webstore/detail/google-keep-chrome-extens/lpcaedmchfhocbbapmcbpinfpgnhiddi)
 - [Desktop app for Google Tasks](https://chrome.google.com/webstore/detail/desktop-app-for-google-ta/lpofefdiokgmcdnnaigddelnfamkkghi)
 
 

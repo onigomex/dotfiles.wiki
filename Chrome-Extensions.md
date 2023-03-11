@@ -5,7 +5,14 @@
     - :https://docs.google.com/
     - :https://docs.google.com/
   - Custom key mappings
-    - map gx closeTabsOnRight
+    ```
+    map gx closeTabsOnRight
+    map h goBack
+    map l goForward
+    #map H previousTab #Cmd+Shft+H
+    #map L nextTab #Cmd+Shift+L
+    unmap t
+    ```
 - [TabNotes](https://chrome.google.com/webstore/detail/tabnotes/omgomlnnfccahaaicaphjjgkjplfkjai)
 - [DeepL Translate: Reading & writing translator](https://chrome.google.com/webstore/detail/deepl-translate-beta-vers/cofdbpoegempjloogbagkncekinflcnj)
 - [Copy as Markdown](https://chrome.google.com/webstore/detail/copy-as-markdown/fkeaekngjflipcockcnpobkpbbfbhmdn)

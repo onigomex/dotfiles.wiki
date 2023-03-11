@@ -22,6 +22,7 @@
 - [Google Keep - Full Screen Edit](https://chrome.google.com/webstore/detail/google-keep-full-screen-e/kcfmkpjpemonceecfpgamaahlkfpjhdk)
 - [Full Screen for Google Tasks](https://chrome.google.com/webstore/detail/full-screen-for-google-ta/ndbaejgcaecffnhlmdghchfehkflgfkj)
 - [Checker Plus for Google Calendar™](https://chrome.google.com/webstore/detail/checker-plus-for-google-c/hkhggnncdpfibdhinjiegagmopldibha)
+- [User JavaScript and CSS](https://chrome.google.com/webstore/detail/user-javascript-and-css/nbhcbdghjpllgmfilhnhkllmkecfmpld)
 
 
 ### 控え

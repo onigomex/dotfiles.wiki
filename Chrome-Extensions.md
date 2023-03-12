@@ -74,6 +74,6 @@
 - Copy as Markdown
   - current tab: [title](url): Alt + Shift + M
 - はてなブックマーク ブックマーク機能
-  - Activate the extension: Alt + Cmd + B
+  - Activate the extension: Alt + Shift + B
 - Gyazo - Share new screenshots. Instantly.
   - Activate the extension: Alt + Shift + G

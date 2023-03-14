@@ -70,8 +70,8 @@
 <summary>esa</summary>
 
 - Site access > Allow ... > On specific sites
-    - https://*.esa.io/*
-    - https://github.com/*
+    - `https://*.esa.io/*`
+    - `https://github.com/*`
     
 </details>
 

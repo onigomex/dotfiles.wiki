@@ -1,18 +1,9 @@
 ## Chrome Extensions
+※ 印は下記の "Chrome Extensions Settings" に設定記載
+
 ### スタメン
 - [1Password – Password Manager](https://chrome.google.com/webstore/detail/1password-%E2%80%93-password-mana/aeblfdkhhhdcdjpifhhbdiojplfjncoa)
-- [Vimium C - All by Keyboard](https://chrome.google.com/webstore/detail/vimium-c-all-by-keyboard/hfjbmagddngcpeloejdejnfgbamkjaeg)
-  - Excluded URLs and keys
-    - :https://docs.google.com/
-  - Custom key mappings
-    ```
-    map gx closeTabsOnRight
-    map h goBack
-    map l goForward
-    #map H previousTab #Cmd+Shft+H
-    #map L nextTab #Cmd+Shift+L
-    unmap t
-    ```
+- ※ [Vimium C - All by Keyboard](https://chrome.google.com/webstore/detail/vimium-c-all-by-keyboard/hfjbmagddngcpeloejdejnfgbamkjaeg)
 - [TabNotes](https://chrome.google.com/webstore/detail/tabnotes/omgomlnnfccahaaicaphjjgkjplfkjai)
 - [DeepL Translate: Reading & writing translator](https://chrome.google.com/webstore/detail/deepl-translate-beta-vers/cofdbpoegempjloogbagkncekinflcnj)
 - [Copy as Markdown](https://chrome.google.com/webstore/detail/copy-as-markdown/fkeaekngjflipcockcnpobkpbbfbhmdn)
@@ -28,10 +19,7 @@
 - [Markdown Preview Plus](https://chrome.google.com/webstore/detail/markdown-preview-plus/febilkbfcbhebfnokafefeacimjdckgl)
 - [Marinara: Pomodoro® Assistant](https://chrome.google.com/webstore/detail/marinara-pomodoro%C2%AE-assist/lojgmehidjdhhbmpjfamhpkpodfcodef)
 - [esa鮮度](https://chrome.google.com/webstore/detail/esa%E9%AE%AE%E5%BA%A6/gnfoghfdikaeidbbglmeohppeoambfdh)
-- [esarea](https://chrome.google.com/webstore/detail/esarea/pjhancoeamcahkmbmgoonbaggjbpijoc)
-  - Site access > Allow ... > On specific sites
-    - https://*.esa.io/*
-    - https://github.com/*
+- ※ [esarea](https://chrome.google.com/webstore/detail/esarea/pjhancoeamcahkmbmgoonbaggjbpijoc)
 - [Scrapbox List Marker](https://chrome.google.com/webstore/detail/scrapbox-list-marker/blogedecchmdohakakhmboefiiendbec)
 - [Twitter Bookmarks Search](https://chrome.google.com/webstore/detail/twitter-bookmarks-search/flkokionhgagpmnhlngldhbfnblmenen)
 - [Google Keep Chrome 拡張機能](https://chrome.google.com/webstore/detail/google-keep-chrome-extens/lpcaedmchfhocbbapmcbpinfpgnhiddi)
@@ -57,6 +45,35 @@
 - [Subtitles for Language Learning (Prime Video)](https://chrome.google.com/webstore/detail/subtitles-for-language-le/hlofmmmlhfelbfhcpapoackkglljfcnb)
 - [Pushbullet](https://chrome.google.com/webstore/detail/pushbullet/chlffgpmiacpedhhbkiomidkjlcfhogd)
 
+
+## Chrome Extensions Settings
+<!-- Vimium C - All by Keyboard -->
+<details>
+<summary>Vimium C - All by Keyboard</summary>
+
+- Excluded URLs and keys
+    - :https://docs.google.com/
+- Custom key mappings
+    ```
+    map gx closeTabsOnRight
+    map h goBack
+    map l goForward
+    #map H previousTab #Cmd+Shft+H
+    #map L nextTab #Cmd+Shift+L
+    unmap t
+    ```
+    
+</details>
+
+<!-- esa -->
+<details>
+<summary>esa</summary>
+
+- Site access > Allow ... > On specific sites
+    - https://*.esa.io/*
+    - https://github.com/*
+    
+</details>
 
 
 ## Keyboard shortcuts

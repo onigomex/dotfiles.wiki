@@ -52,7 +52,7 @@
 <summary>Vimium C - All by Keyboard</summary>
 
 - Excluded URLs and keys
-    - :`https://docs.google.com/`
+    - `:https://docs.google.com/`
 - Custom key mappings
     ```
     map gx closeTabsOnRight

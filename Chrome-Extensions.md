@@ -29,6 +29,9 @@
 - [Marinara: Pomodoro® Assistant](https://chrome.google.com/webstore/detail/marinara-pomodoro%C2%AE-assist/lojgmehidjdhhbmpjfamhpkpodfcodef)
 - [esa鮮度](https://chrome.google.com/webstore/detail/esa%E9%AE%AE%E5%BA%A6/gnfoghfdikaeidbbglmeohppeoambfdh)
 - [esarea](https://chrome.google.com/webstore/detail/esarea/pjhancoeamcahkmbmgoonbaggjbpijoc)
+  - Site access > Allow ... > On specific sites
+    - https://*.esa.io/*
+    - https://github.com/*
 - [Scrapbox List Marker](https://chrome.google.com/webstore/detail/scrapbox-list-marker/blogedecchmdohakakhmboefiiendbec)
 - [Twitter Bookmarks Search](https://chrome.google.com/webstore/detail/twitter-bookmarks-search/flkokionhgagpmnhlngldhbfnblmenen)
 - [Google Keep Chrome 拡張機能](https://chrome.google.com/webstore/detail/google-keep-chrome-extens/lpcaedmchfhocbbapmcbpinfpgnhiddi)

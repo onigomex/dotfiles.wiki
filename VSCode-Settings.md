@@ -218,3 +218,11 @@ echo '  ]\n}';
 - CLI Install: `code --install-extension ms-vscode-remote.remote-containers`
 
 </details>
+
+
+
+## References
+- [割と突き詰めてやったvim→vscode移行 - Qiita](https://qiita.com/y-mattun/items/45776b7e1942edb2f727)
+- [VSCodeでNERDTreeの操作を再現 - Qiita](https://qiita.com/Kyou13/items/d3dffecbba5b89e8b771)
+- [VimmerのVimmerによるVimmerのためのVSCode環境構築(Part1) – Freaky Engineer Notes](https://fe-notes.work/posts/20200708_vsvim01/)
+- [VSCodeでいい感じにVimを使うための設定 (Windows) │ wonwon eater](https://wonwon-eater.com/vscode-vim/)

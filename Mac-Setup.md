@@ -124,14 +124,12 @@
 
 
 ### VSCode
+※ 設定自体はここで管理: [VSCode Settings](https://github.com/onigomex/dotfiles/wiki/VSCode-Settings)
+
 1. アカウント > Turn on Settings Sync...
 1. すべて選択した上で、Sign in & Turn on > Sign in with GitHub
 1. Authorize Visual-Studio-Code で連携する（初回のみ）
 1. しばらくすると、Settings Sync is turned on と表示され、リモート/GitHub に保存していた設定がローカルに同期される。
-
-- VSCode Settings
-
-
 
 
 ### Desktop Icons

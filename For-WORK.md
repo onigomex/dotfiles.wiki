@@ -14,6 +14,7 @@ aws-nuke
 awscli
 #awscli-setup
 #brave
+brewlet
 cheat
 csview
 delta

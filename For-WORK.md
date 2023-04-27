@@ -38,6 +38,7 @@ gron
 #gyazo
 hammerspoon
 homebrew
+imagemagick
 jq
 kubernetes
 licecap

@@ -54,6 +54,7 @@
 
 - Excluded URLs and keys
     - `:https://docs.google.com/`
+    - `:https://drive.google.com/`
 - Custom key mappings
     ```
     map gx closeTabsOnRight

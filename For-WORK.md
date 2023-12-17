@@ -16,6 +16,7 @@ awscli
 #brave
 brewlet
 cheat
+colima
 csview
 delta
 direnv
@@ -25,6 +26,7 @@ dog
 efm-langserver
 fd
 ffmpeg
+finch
 fzf
 gh
 ghq
@@ -56,7 +58,6 @@ pipx
 poetry
 pyenv
 python
-rancher-desktop
 ripgrep
 ruby
 ssh

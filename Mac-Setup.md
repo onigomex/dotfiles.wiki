@@ -6,11 +6,26 @@
   - ※ 初回は、Xcode のインストールで処理が終了するので、その後、以下を実行後にもう一度実行する。 
   - NOTE:sudo password を実施する。
   - NOTE:for Applec Silicon Mac を実施する。
-  - ※ [仕事用マシンをセットアップする場合](https://github.com/onigomex/dotfiles/wiki/For-WORK)
+
+
+### For WORK
+```
+# Configuration
+## https://github.com/onigomex/dotfiles#rolesgit
+% export GIT_USERNAME=foo
+% export GIT_EMAIL=bar@baz.com
+
+# Install dotfiles
+% export DOTF_ROLES_FILE=roles.work.lst
+% curl -fsSL https://raw.githubusercontent.com/onigomex/dotfiles/HEAD/install.sh | zsh
+```
 
 
 
 ## セットアップ
+インストール後の個別セットアップ（ゆくゆくは roles/ROLE 内に組み込みたい）
+
+
 ### Keyboard
 - System Preferences > Keyboard > Keyboard
   - Touch Bar shows: F1, F2, etc. Keys

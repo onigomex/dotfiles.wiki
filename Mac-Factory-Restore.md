@@ -1,12 +1,12 @@
 ## 対象
-- M[123] Mac
+- Apple Silicon Mac
 
 
 ## 事前準備（手放す時のみ）
 1. iTunes から Sign Out する
 1. iCloud から Sign Out する
 1. iMessage から Sign Out する
-1. NVRAM をリセットする ※ M1 Mac の場合は省略可
+1. NVRAM をリセットする ※ Apple Silicon Mac の場合は省略可
 1. Bluetooth デバイスペアリング解除
 
 - refs. [Mac を売却、譲渡、下取りに出す前にやっておくべきこと - Apple サポート (日本)](https://support.apple.com/ja-jp/HT201065)

@@ -1,11 +1,7 @@
 ## インストール
-- Terminal を起動する。
-- Safari を起動して、[github.com/onigomex/dotfiles](https://github.com/onigomex/dotfiles) にアクセスする。
-- README の以下を実施する。
-  - Installation の URL をコピーして、Terminal で実行する。
-  - ※ 初回は、Xcode のインストールで処理が終了するので、その後、以下を実行後にもう一度実行する。 
-  - NOTE:sudo password を実施する。
-  - NOTE:for Applec Silicon Mac を実施する。
+1. [Setup](https://github.com/onigomex/dotfiles?tab=readme-ov-file#setup)
+1. [NOTE: sudo password](https://github.com/onigomex/dotfiles?tab=readme-ov-file#note-sudo-password)
+1. [Installation](https://github.com/onigomex/dotfiles?tab=readme-ov-file#installation)
 
 
 ### For WORK

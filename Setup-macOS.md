@@ -107,25 +107,6 @@
 1. しばらくすると、Settings Sync is turned on と表示され、リモート/GitHub に保存していた設定がローカルに同期される。
 
 
-### Desktop Icons
-- Desktop コンテキストメニュー > Show View Options
-- Sort By: Name
-- Icon size: 20 x 20
-- Grid spacing: max
-- Text size: 10
-- Label position: Right
-
-
-### Screen Shot
-```
-% _screenshotdir="$HOME/Desktop/_ScreenShot"
-% mkdir -p $_screenshotdir
-% defaults write com.apple.screencapture location $_screenshotdir
-% defaults write com.apple.screencapture name ""
-% killall SystemUIServer
-```
-
-
 ### Apple ID > iCloud
 - Apps on this Mac using iCloud:
     - iCloud Drive

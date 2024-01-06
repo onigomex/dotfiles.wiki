@@ -20,21 +20,9 @@
 
 
 ## セットアップ
-インストール後の個別セットアップ（ゆくゆくは roles/ROLE 内に組み込みたい）
+インストール後の個別セットアップ（TODO: roles/ROLE 内に組み込みたい）
 
-
-### Keyboard
-- System Preferences > Keyboard > Keyboard
-  - Touch Bar shows: F1, F2, etc. Keys
-  - Modifier Keys > Caps Lock Key: Control
-
-
-### Spotlight
-- System Preferences > Spotlight > Search Results
-  - Applications
-  - Calculator
-  - Folders
-  - System Preferences
+- [macos](https://github.com/onigomex/dotfiles/tree/main/roles/macos)
 
 
 ### Hammerspoon

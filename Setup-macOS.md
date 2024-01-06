@@ -80,31 +80,6 @@
   - Want to keep your Mac backed up? => Not now => Continue to Dropbox
 
 
-### Dock & Menu Bar
-- System Preferences > Dock & Menu Bar
-- Dock
-  - Size: 25%
-  - Magnification: OFF, 100%(= max)
-- Position on screen: Left
-- Etc
-  - Minimize window using: Genie effect
-  - Double-click a window's title bar to "zoom"
-  - Animate opening applications
-  - Automatically hide and show the Dock
-  - Show indicators for open applications
-- Dock のアプリケーションを全て削除しゴミ箱だけにする。
-  - ※以後は、起動中のアプリだけが Dock に表示される。
-
-
-### Finder
-- View 
-  - as List
-  - Show Path Bar
-  - Show Preview
-- 隠しファイル・フォルダを表示
-  - `% defaults write com.apple.finder AppleShowAllFiles TRUE; killall Finder`
-
-
 ### Terminal
 - Profile を Nord に変更する。
   - `% open ~/.config/colorscheme/Nord.terminal` OR Download Nord Terminal App Profile: https://github.com/arcticicestudio/nord-terminal-app

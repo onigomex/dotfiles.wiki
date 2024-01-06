@@ -23,15 +23,7 @@
 インストール後の個別セットアップ（TODO: roles/ROLE 内に組み込みたい）
 
 - [macos](https://github.com/onigomex/dotfiles/tree/main/roles/macos)
-
-
-### Hammerspoon
-- Security & Privacy > Accessibility から許可する。
-- Preferences から、以下をチェックして設定を保存する。
-  - Launch Hammerspoon at login
-  - Check for updates
-  - Show menu icon
-  - Enable Accessibility
+- [Hammerspoon](https://github.com/onigomex/dotfiles/tree/main/roles/hammerspoon)
 
 
 ### Google Japanese IME

@@ -24,15 +24,7 @@
 
 - [macos](https://github.com/onigomex/dotfiles/tree/main/roles/macos)
 - [Hammerspoon](https://github.com/onigomex/dotfiles/tree/main/roles/hammerspoon)
-
-
-### Google Japanese IME
-- System Preferences > Keyboard... > Input Sources を選択し、以下を追加
-  - Alphanumeric（Google）
-  - Hiragana（Google）
-  - Japanese - Romaji（ことえり）
-    - Input modes > Romaji にチェックする。
-    - そうすると、ABC が消せるので、その後にことえりも削除すると、Google 日本語入力のみにできる。
+- [Google Japanese IME](https://github.com/onigomex/dotfiles/tree/main/roles/google-japanese-ime)
 
 
 ### Google Chrome

@@ -33,20 +33,6 @@
 - [cheat](https://github.com/onigomex/dotfiles/tree/main/roles/cheat)
 
 
-### dotfiles 更新環境
-```
-% ssh-add-keys
-% ghq get git@github.com:onigomex/dotfiles.git
-% repo
-% pwd
-/Users/USER_NAME/src/github.com/onigomex/dotfiles
-% git fetch; git branch -a
-% git checkout images
-% git checkout main
-```
-
-
-
 
 ## iCloud Settings
 - Apps on this Mac using iCloud:

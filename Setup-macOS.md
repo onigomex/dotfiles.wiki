@@ -1,3 +1,18 @@
+## Apple ID > iCloud
+- Apps on this Mac using iCloud:
+    - iCloud Drive
+        - Automator.app
+        - Obsidian.app
+        - System Preferences.app
+    - Reminders
+    - Notes
+    - Safari
+    - Find My Mac
+- Optimize Mac Storage: OFF
+    - => .icloud 拡張子ファイルを作成させないため
+
+
+
 ## インストール
 1. [Setup](https://github.com/onigomex/dotfiles?tab=readme-ov-file#setup)
 1. [Installation](https://github.com/onigomex/dotfiles?tab=readme-ov-file#installation)
@@ -16,12 +31,10 @@
     % export DOTF_ROLES_FILE=roles.work.lst
     % curl -fsSL https://raw.githubusercontent.com/onigomex/dotfiles/HEAD/install.sh | zsh
     ```
-    
 
 
-## セットアップ
-インストール後の個別セットアップ
 
+## インストール後設定
 - [macos](https://github.com/onigomex/dotfiles/tree/main/roles/macos)
 - [Hammerspoon](https://github.com/onigomex/dotfiles/tree/main/roles/hammerspoon)
 - [Google Japanese IME](https://github.com/onigomex/dotfiles/tree/main/roles/google-japanese-ime)
@@ -31,10 +44,8 @@
 - [Vim](https://github.com/onigomex/dotfiles/tree/main/roles/vim)
 - [tmux](https://github.com/onigomex/dotfiles/tree/main/roles/tmux)
 - [vscode](https://github.com/onigomex/dotfiles/tree/main/roles/vscode)
-
-
-### cheat
-- See: https://github.com/onigomex/dotfiles/blob/main/roles/cheat/README.md#installation
+- [gh](https://github.com/onigomex/dotfiles/tree/main/roles/gh)
+- [cheat](https://github.com/onigomex/dotfiles/tree/main/roles/cheat)
 
 
 ### dotfiles 更新環境
@@ -47,14 +58,4 @@
 % git fetch; git branch -a
 % git checkout images
 % git checkout main
-```
-
-
-### gh
-```
-% gh auth login
-? What account do you want to log into? GitHub.com
-? What is your preferred protocol for Git operations? HTTPS
-? Authenticate Git with your GitHub credentials? Yes
-? How would you like to authenticate GitHub CLI? Login with a web browser
 ```

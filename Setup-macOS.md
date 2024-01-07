@@ -27,42 +27,11 @@
 - [Google Japanese IME](https://github.com/onigomex/dotfiles/tree/main/roles/google-japanese-ime)
 - [Google Chrome](https://github.com/onigomex/dotfiles/tree/main/roles/google-chrome)
 - [Maccy](https://github.com/onigomex/dotfiles/tree/main/roles/maccy)
+- [Terminal](https://github.com/onigomex/dotfiles/tree/main/roles/terminal)
+- [Vim](https://github.com/onigomex/dotfiles/tree/main/roles/vim)
+- [tmux](https://github.com/onigomex/dotfiles/tree/main/roles/tmux)
+- [vscode](https://github.com/onigomex/dotfiles/tree/main/roles/vscode)
 
-
-
-### Dropbox
-- Security & Privacy > Accessibility から許可する。
-- ログインする。
-- ウィザードでは、以下を選択する。
-  - Make files local
-  - Want to keep your Mac backed up? => Not now => Continue to Dropbox
-
-
-### Terminal
-- Profile を Nord に変更する。
-  - `% open ~/.config/colorscheme/Nord.terminal` OR Download Nord Terminal App Profile: https://github.com/arcticicestudio/nord-terminal-app
-  - インポートして、Default に設定する。
-- Profiles > Shell:
-  - When the shell exits: Close the window
-- Profiles > Advanced:
-  - Bell: 全てのチェックを外す
-
-
-### Vim
-- プラグインインストール: % vim +PlugInstall
-
-
-### tmux
-- プラグインインストール: `%open tmux.conf` =>  `<prefix> + I`
-
-
-### VSCode
-※ 設定自体はここで管理: [VSCode Settings](https://github.com/onigomex/dotfiles/wiki/VSCode-Settings)
-
-1. アカウント > Turn on Settings Sync...
-1. すべて選択した上で、Sign in & Turn on > Sign in with GitHub
-1. Authorize Visual-Studio-Code で連携する（初回のみ）
-1. しばらくすると、Settings Sync is turned on と表示され、リモート/GitHub に保存していた設定がローカルに同期される。
 
 
 ### Apple ID > iCloud
@@ -77,11 +46,6 @@
     - Find My Mac
 - Optimize Mac Storage: OFF
     - => .icloud 拡張子ファイルを作成させないため
-
-
-### Zoom
-- Accessibility > Zoom
-    - Use scroll gesture with modifier keys to zoom: ^Control
 
 
 ### cheat

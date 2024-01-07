@@ -46,4 +46,3 @@
 - Find My Mac: On
 - Reminders: On
 - Safari: On
-- Freeform: On

@@ -1,24 +1,9 @@
-## Apple ID > iCloud
-- Apps on this Mac using iCloud:
-    - iCloud Drive
-        - Automator.app
-        - Obsidian.app
-        - System Preferences.app
-    - Reminders
-    - Notes
-    - Safari
-    - Find My Mac
-- Optimize Mac Storage: OFF
-    - => .icloud 拡張子ファイルを作成させないため
-
-
-
 ## インストール
 1. [Setup](https://github.com/onigomex/dotfiles?tab=readme-ov-file#setup)
 1. [Installation](https://github.com/onigomex/dotfiles?tab=readme-ov-file#installation)
 
 
-### For WORK
+### for WORK
 1. [Setup](https://github.com/onigomex/dotfiles?tab=readme-ov-file#setup)
 1. [Configuration](https://github.com/onigomex/dotfiles?tab=readme-ov-file#configuration)
     ```
@@ -59,3 +44,19 @@
 % git checkout images
 % git checkout main
 ```
+
+
+
+
+## iCloud Settings
+- Apps on this Mac using iCloud:
+    - iCloud Drive
+        - Automator.app
+        - Obsidian.app
+        - System Preferences.app
+    - Reminders
+    - Notes
+    - Safari
+    - Find My Mac
+- Optimize Mac Storage: OFF
+    - => .icloud 拡張子ファイルを作成させないため

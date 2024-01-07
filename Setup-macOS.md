@@ -25,35 +25,9 @@
 - [macos](https://github.com/onigomex/dotfiles/tree/main/roles/macos)
 - [Hammerspoon](https://github.com/onigomex/dotfiles/tree/main/roles/hammerspoon)
 - [Google Japanese IME](https://github.com/onigomex/dotfiles/tree/main/roles/google-japanese-ime)
+- [Google Chrome](https://github.com/onigomex/dotfiles/tree/main/roles/google-chrome)
+- [Maccy](https://github.com/onigomex/dotfiles/tree/main/roles/maccy)
 
-
-### Google Chrome
-- 起動する。
-- Set Google Chrome as your default browser のみチェックして、Start Google Chrome
-- Google アカウントでログインする。
-- 設定を同期する。
-
-
-### 1Password
-- 1Password にログインする。
-- アイコンのコンテキストメニュー > セキュリティ > 1Password を自動的にロックする: OFF
-
-
-### DuckDuckGo
-- 外観: Black
-- フォントサイズ: 中
-- セーフサーチ: 標準
-- 自動読み込み: ON
-
-
-### Maccy
-- Preferences から以下を設定する。
-  - Hotkey: command + shift + V
-  - Launch at login
-  - Check for updates automatically
-  - Paste automatically
-  - Paste without formatting
-- Security & Privacy > Accessibility から許可する。
 
 
 ### Dropbox

@@ -20,7 +20,7 @@
 
 
 ## セットアップ
-インストール後の個別セットアップ（TODO: roles/ROLE 内に組み込みたい）
+インストール後の個別セットアップ
 
 - [macos](https://github.com/onigomex/dotfiles/tree/main/roles/macos)
 - [Hammerspoon](https://github.com/onigomex/dotfiles/tree/main/roles/hammerspoon)

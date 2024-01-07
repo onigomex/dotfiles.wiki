@@ -34,15 +34,16 @@
 
 
 
-## iCloud Settings
-- Apps on this Mac using iCloud:
-    - iCloud Drive
-        - Automator.app
-        - Obsidian.app
-        - System Preferences.app
-    - Reminders
-    - Notes
-    - Safari
-    - Find My Mac
+## iCloud
 - Optimize Mac Storage: OFF
-    - => .icloud 拡張子ファイルを作成させないため
+    - .icloud 拡張子ファイルを作成させないため
+
+### Apps Using iCloud:
+- iCloud Drive: On
+  - Sync this Mac: On
+  - Desktop & Documents Folders: Off
+- Notes: On
+- Find My Mac: On
+- Reminders: On
+- Safari: On
+- Freeform: On

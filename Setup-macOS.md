@@ -24,6 +24,7 @@
 - [Hammerspoon](https://github.com/onigomex/dotfiles/tree/main/roles/hammerspoon)
 - [Google Japanese IME](https://github.com/onigomex/dotfiles/tree/main/roles/google-japanese-ime)
 - [Google Chrome](https://github.com/onigomex/dotfiles/tree/main/roles/google-chrome)
+    - TODO: あとでロールに1pass: Extensitons アイコン右クリック > 設定 > セキュリティ > 1Passwordを自動的にロックする = OFF
 - [Maccy](https://github.com/onigomex/dotfiles/tree/main/roles/maccy)
 - [Terminal](https://github.com/onigomex/dotfiles/tree/main/roles/terminal)
 - [Vim](https://github.com/onigomex/dotfiles/tree/main/roles/vim)

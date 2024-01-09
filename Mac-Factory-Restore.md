@@ -16,7 +16,7 @@
 
 ### サインアウト
 1. Apple ID から Sign Out する（そうすれば、iTunes, iCloud, iMessage からも Sign Out できる）
-1. Bluetooth デバイスペアリング解除
+1. Bluetooth デバイスペアリング解除（※ 初期化するなら不要なはずだが念のため）
 - refs. [Mac を売却、譲渡、下取りに出す前にやっておくべきこと - Apple サポート (日本)](https://support.apple.com/ja-jp/HT201065)
 
 

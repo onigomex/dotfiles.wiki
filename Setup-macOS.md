@@ -21,6 +21,7 @@
 
 ## インストール後設定
 - [macos](https://github.com/onigomex/dotfiles/tree/main/roles/macos)
+    - TODO: あとでロールに Function key をいきなり効かす設定 ON
 - [Hammerspoon](https://github.com/onigomex/dotfiles/tree/main/roles/hammerspoon)
 - [Google Japanese IME](https://github.com/onigomex/dotfiles/tree/main/roles/google-japanese-ime)
 - [Google Chrome](https://github.com/onigomex/dotfiles/tree/main/roles/google-chrome)

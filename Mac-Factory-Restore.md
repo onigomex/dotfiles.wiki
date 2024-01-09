@@ -12,12 +12,14 @@
 1. [ハードウェア > ストレージ > マウントポイント"/"] 画面をキャプチャする（※ 容量）
 1. 画像編集: シリアル番号はモザイク加工する（or 最初からキャプチャに含めない）
 1. キャプチャ画像を Google Photo に Upload する
+- ref. [Mac のモデル名とシリアル番号を調べる - Apple サポート (日本)](https://support.apple.com/ja-jp/102767)
+- ref. [Mac ノートブックのバッテリーの充放電回数を調べる - Apple サポート (日本)](https://support.apple.com/ja-jp/102888)
 
 
 ### サインアウト
 1. Apple ID から Sign Out する（そうすれば、iTunes, iCloud, iMessage からも Sign Out できる）
 1. Bluetooth デバイスペアリング解除（※ 初期化するなら不要なはずだが念のため）
-- refs. [Mac を売却、譲渡、下取りに出す前にやっておくべきこと - Apple サポート (日本)](https://support.apple.com/ja-jp/HT201065)
+- ref. [Mac を売却、譲渡、下取りに出す前にやっておくべきこと - Apple サポート (日本)](https://support.apple.com/ja-jp/HT201065)
 
 
 

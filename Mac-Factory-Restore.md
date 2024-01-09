@@ -10,7 +10,7 @@
 1. [ハードウェア] 画面をキャプチャする（※ 機種ID（これで検索すれば機器詳細を確認可能））
 1. [ハードウェア > 電源 > バッテリー情報] 画面をキャプチャする（※ 状態情報:充放電回数、状態、最大容量）
 1. [ハードウェア > ストレージ > マウントポイント"/"] 画面をキャプチャする（※ 容量）
-1. 画像編集: シリアル番号はモザイク（削除）加工する（or 最初からキャプチャに含めない）
+1. 画像編集: シリアル番号はモザイク（or 削除）加工する（or 最初からキャプチャに含めない）
 1. キャプチャ画像を Google Photo に Upload する
 - ref. [Mac のモデル名とシリアル番号を調べる - Apple サポート (日本)](https://support.apple.com/ja-jp/102767)
 - ref. [Mac ノートブックのバッテリーの充放電回数を調べる - Apple サポート (日本)](https://support.apple.com/ja-jp/102888)
@@ -27,6 +27,6 @@
 1. OS シャットダウン
 1. 電源ボタンを長押しし、Loading startup options… が表示されたら離してOK
 1. Options を選択（※ Macintosh HD を選択するとそのまま起動する）
-1. Disk Utility: Internal > Untitled Volume or Machintosh HD を Volume(-) から Delete（※ 単に Reinstall macOS を選ぶと初期化はできない）
+1. Disk Utility: Internal > Machintosh HD（or Untitled Volume）を Volume(-) から Delete（※ 単に Reinstall macOS を選ぶと初期化はできない）
 1. Activate Mac 画面の右上より Wifi 再接続（設定情報が全て消滅するため）
 1. Reinstall macOS

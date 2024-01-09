@@ -28,6 +28,8 @@
     - TODO: あとでロールに　1pass: Extensitons アイコン右クリック > 設定 > セキュリティ > 1Passwordを自動的にロックする = OFF
     - TODO: あとでロールに　1pass: Accounts & vaults（各環境に応じて適切に設定する）
 - [Maccy](https://github.com/onigomex/dotfiles/tree/main/roles/maccy)
+    - TODO: あとでロールに fd -e HEIC | while read line; do echo $line; convert $line -quality 80 $line.jpg; done
+    - wezterm:   audible_bell = "Disabled",
 - [Terminal](https://github.com/onigomex/dotfiles/tree/main/roles/terminal)
 - [Vim](https://github.com/onigomex/dotfiles/tree/main/roles/vim)
 - [tmux](https://github.com/onigomex/dotfiles/tree/main/roles/tmux)

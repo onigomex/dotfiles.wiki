@@ -25,7 +25,6 @@
 - [Google Japanese IME](https://github.com/onigomex/dotfiles/tree/main/roles/google-japanese-ime)
 - [Google Chrome](https://github.com/onigomex/dotfiles/tree/main/roles/google-chrome)
 - [Maccy](https://github.com/onigomex/dotfiles/tree/main/roles/maccy)
-- [Terminal](https://github.com/onigomex/dotfiles/tree/main/roles/terminal)
 - [Vim](https://github.com/onigomex/dotfiles/tree/main/roles/vim)
 - [tmux](https://github.com/onigomex/dotfiles/tree/main/roles/tmux)
 - [vscode](https://github.com/onigomex/dotfiles/tree/main/roles/vscode)

@@ -17,5 +17,5 @@ TODO: 過去に入れた plugin も書いておく。また入れたくなるか
 - Improved fzf.vim written in lua
 - これがあれば、telescope.nvim はいらん
 
-#### nvim-tree/nvim-web-devicons
+#### [nvim-tree/nvim-web-devicons](https://github.com/nvim-tree/nvim-web-devicons)
 - ステータスラインやファイルツリー上でロゴを表示するためのプラグイン

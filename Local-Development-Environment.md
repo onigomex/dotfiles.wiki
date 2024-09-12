@@ -13,6 +13,22 @@
 - test, lint, fmt は同梱されている pytest, ruff を使用する。
 
 
+### Usage
+```
+% mkdir example; cd $_
+% rye init .
+% rye python pin 3.10
+% rye sync
+% python -V
+Python 3.10.14
+% rye add ruff
+% rye list
+ruff==0.6.4
+% rye run ruff check
+All checks passed!
+```
+
+
 
 ## Go
 

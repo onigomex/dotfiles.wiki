@@ -12,8 +12,6 @@
 - rye を使う（uv が単体で成熟するまで）。
 - test, lint, fmt は同梱されている pytest, ruff を使用する。
 
-
-### Usage
 ```
 % mkdir example; cd $_
 % rye init .

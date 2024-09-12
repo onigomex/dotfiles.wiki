@@ -6,3 +6,23 @@
 - devbox を使って必要な Runtime を導入して開発スタート
 - ある程度整ったら、`devbox generate devcontainer`
 - todo: AWS, terraform, github actions(act)
+
+
+## Python
+- uv 
+- Ruff
+
+## Go
+
+
+## TypeScript
+
+
+## PHP
+
+
+## Terraform
+
+
+## GitHub Actions
+

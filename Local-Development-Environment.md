@@ -8,6 +8,15 @@
 - todo: AWS, terraform, github actions(act)
 
 
+## todo
+- docker
+- mise
+    - python, venv 自動切り替え => rye 使ってても lsp で補完や定義ジャンプするなら activate をする必要はあるので。そうしないと参照が効かない。
+- devbox
+- k8s
+- チーム開発（開発環境を同じにする devbox => devcontainer）
+
+
 ## Python
 - rye を使う（uv が単体で成熟するまで）。
 - test, lint, fmt は同梱されている pytest, ruff を使用する。
@@ -41,4 +50,10 @@ All checks passed!
 
 
 ## GitHub Actions
+
+
+## Playwright
+
+
+## k6
 

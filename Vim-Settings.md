@@ -1,13 +1,21 @@
 TODO: 過去に入れた plugin も書いておく。また入れたくなるかもしれないので。
 
 ## Neovim Plugins
-- [x] nordtheme/vim
-- [x] lambdalisue/fern.vim
-- [x] lambdalisue/vim-fern-hijack
-- [x] ibhagwan/fzf-lua
+- colorscheme
+    - [x] nordtheme/vim
+- fern
+    - [x] lambdalisue/fern.vim
+    - [x] lambdalisue/vim-fern-hijack
+- fzf
+    - [x] ibhagwan/fzf-lua
     - [x] nvim-tree/nvim-web-devicons
+- session
+    - [x] rmagatti/auto-session
+- ui
+    - [x] simeji/winresizer 
+- lsp
 
- 
+
 ### [nordtheme/vim](https://github.com/nordtheme/vim)
 - カラースキーマ
 
@@ -21,5 +29,12 @@ TODO: 過去に入れた plugin も書いておく。また入れたくなるか
 - Improved fzf.vim written in lua
 - これがあれば、telescope.nvim はいらん
 
-#### [nvim-tree/nvim-web-devicons](https://github.com/nvim-tree/nvim-web-devicons)
+### [nvim-tree/nvim-web-devicons](https://github.com/nvim-tree/nvim-web-devicons)
 - ステータスラインやファイルツリー上でロゴを表示するためのプラグイン
+
+### [rmagatti/auto-session](https://github.com/rmagatti/auto-session)
+- セッションを保存して次に開いた時に復元する
+
+### [simeji/winresizer](https://github.com/simeji/winresizer)
+- 画面リサイズを hjkl キーで行える。
+

@@ -64,63 +64,63 @@
 ### [simeji/winresizer](https://github.com/simeji/winresizer)
 - 画面リサイズを hjkl キーで行える。
 
-### neovim/nvim-lspconfig
+### [neovim/nvim-lspconfig](https://github.com/neovim/nvim-lspconfig) 
 - 各 LSP の設定をいい感じにしてくれたり、使いやすくしてくれるプラグイン。builtin LSP 生だと全部自前で設定する必要があるため。
   - vim.lsp API 呼出のラッピング
   - utility command の提供 (e.g. LspInfo, LspStart, LspLog)
   - サーバーの種類ごとのデフォルト設定の提供（上書き可）
 
-### williamboman/mason.nvim
+### [williamboman/mason.nvim](https://github.com/williamboman/mason.nvim)
 - LS, debugger, formatter, linter 等のインストーラー、PATH も通してくれる（手動でインストールするのは大変なので）。
 
-### williamboman/mason-lspconfig.nvim
+### [williamboman/mason-lspconfig.nvim]()
 - mason.nvim（インストール） と nvim-lspconfig（設定）の橋渡し役で、インストールした LS の設定を自動セットアップする。
 
-### nvimtools/none-ls.nvim
+### [nvimtools/none-ls.nvim]()
 - LSP の規格に合わない Linter, Formatter を LSP like に動かせるツール。様々な Linter/Formatter 用に予め設定が用意されている。
 - アーカイブされた null-ls.nvim の代替手段で、nvim コミュニティにより作られた。
 
-### nvim-lua/plenary.nvim
+### [nvim-lua/plenary.nvim]()
 - Neovim Lua の便利関数集（非同期処理を実装するための関数群など）
 - nvimtools/none-ls.nvim, folke/todo-comments.nvim が依存しているためインストールする必要がある。
 
-### hrsh7th/nvim-cmp
+### [hrsh7th/nvim-cmp]()
 - 補完エンジン本体。LSP だけだと補完は効かないのでこれを入れる。補完を動かすには別途各種補完ソースが必要になる。
 
-### hrsh7th/cmp-nvim-lsp
+### [hrsh7th/cmp-nvim-lsp]()
 - LSP が提案する補完候補をソースにする。lspconfig の capabilities をこれで上書きするとことで使えるようになる。
 
-### hrsh7th/cmp-path
+### [hrsh7th/cmp-path]()
 - path を補完ソースにする。
 
-### hrsh7th/vim-vsnip
+### [hrsh7th/vim-vsnip]()
 - スニペットエンジン本体。スニペットを動かすには別途スニペットソースが必要になる。
 
-### hrsh7th/cmp-vsnip
+### [hrsh7th/cmp-vsnip]()
 - スニペットを nvim-cmp の補完ソースに設定することで補完が効くようになる（スニペットエンジン本体も別途必要）。
 
-### rafamadriz/friendly-snippets
+### [rafamadriz/friendly-snippets]()
 - 便利なスニペットコレクション。vim-vsnip とともに使用する。
 
-### ray-x/lsp_signature.nvim
+### [ray-x/lsp_signature.nvim]()
 - 挿入モード時に関数引数のヘルプを入力に合わせながら表示する。
 
-### RRethy/vim-illuminate
+### [RRethy/vim-illuminate]()
 - 同じ変数をハイライトする。
 
-### akinsho/toggleterm.nvim
-### smoka7/hop.nvim
-### kylechui/nvim-surround
-### windwp/nvim-autopairs
-### lewis6991/gitsigns.nvim
-### nvim-lualine/lualine.nvim
-### nvim-tree/nvim-web-devicons
-### folke/todo-comments.nvim
-### echasnovski/mini.indentscope
-### b0o/incline.nvim
-### echasnovski/mini.splitjoin
-### windwp/nvim-autopairs
-### folke/trouble.nvim
+### [akinsho/toggleterm.nvim]()
+### [smoka7/hop.nvim]()
+### [kylechui/nvim-surround]()
+### [windwp/nvim-autopairs]()
+### [lewis6991/gitsigns.nvim]()
+### [nvim-lualine/lualine.nvim]()
+### [nvim-tree/nvim-web-devicons]()
+### [folke/todo-comments.nvim]()
+### [echasnovski/mini.indentscope]()
+### [b0o/incline.nvim]()
+### [echasnovski/mini.splitjoin]()
+### [windwp/nvim-autopairs]()
+### [folke/trouble.nvim]()
 
 
 

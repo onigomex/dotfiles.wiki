@@ -151,6 +151,13 @@
 
 
 
+## LSP 補足
+- Neovim では、builtin LSP でプラグインなしでも LSP は使える。
+- しかし、LS のインストールや、それらの設定、クライアント側からの使い勝手の設定などを自前で整えるのは手間なのでプラグインを使用し楽をする。
+- LSP でやりたいこと: エラー検出、定義ジャンプ・情報表示、補完、変数名リネーム
+
+
+
 ## Refs
 - [Neovim の LSP を設定するための基本知識](https://zenn.dev/vim_jp/articles/40b2c348386f88)
 - [Neovim の LSP 関係のプラグインの役割](https://zenn.dev/futsuuu/articles/3b74a8acec166e#null-ls.nvim)

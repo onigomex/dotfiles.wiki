@@ -76,51 +76,77 @@
 ### [williamboman/mason-lspconfig.nvim](https://github.com/williamboman/mason-lspconfig.nvim)
 - mason.nvim（インストール） と nvim-lspconfig（設定）の橋渡し役で、インストールした LS の設定を自動セットアップする。
 
-### [nvimtools/none-ls.nvim]()
+### [nvimtools/none-ls.nvim](https://github.com/nvimtools/none-ls.nvim)
 - LSP の規格に合わない Linter, Formatter を LSP like に動かせるツール。様々な Linter/Formatter 用に予め設定が用意されている。
 - アーカイブされた null-ls.nvim の代替手段で、nvim コミュニティにより作られた。
 
-### [nvim-lua/plenary.nvim]()
+### [nvim-lua/plenary.nvim](https://github.com/nvim-lua/plenary.nvim)
 - Neovim Lua の便利関数集（非同期処理を実装するための関数群など）
 - nvimtools/none-ls.nvim, folke/todo-comments.nvim が依存しているためインストールする必要がある。
 
-### [hrsh7th/nvim-cmp]()
+### [hrsh7th/nvim-cmp](https://github.com/hrsh7th/nvim-cmp)
 - 補完エンジン本体。LSP だけだと補完は効かないのでこれを入れる。補完を動かすには別途各種補完ソースが必要になる。
 
-### [hrsh7th/cmp-nvim-lsp]()
+### [hrsh7th/cmp-nvim-lsp](https://github.com/hrsh7th/cmp-nvim-lsp)
 - LSP が提案する補完候補をソースにする。lspconfig の capabilities をこれで上書きするとことで使えるようになる。
 
-### [hrsh7th/cmp-path]()
+### [hrsh7th/cmp-path](https://github.com/hrsh7th/cmp-path)
 - path を補完ソースにする。
 
-### [hrsh7th/vim-vsnip]()
+### [hrsh7th/vim-vsnip](https://github.com/hrsh7th/vim-vsnip)
 - スニペットエンジン本体。スニペットを動かすには別途スニペットソースが必要になる。
 
-### [hrsh7th/cmp-vsnip]()
+### [hrsh7th/cmp-vsnip](https://github.com/hrsh7th/cmp-vsnip)
 - スニペットを nvim-cmp の補完ソースに設定することで補完が効くようになる（スニペットエンジン本体も別途必要）。
 
-### [rafamadriz/friendly-snippets]()
+### [rafamadriz/friendly-snippets](https://github.com/rafamadriz/friendly-snippets)
 - 便利なスニペットコレクション。vim-vsnip とともに使用する。
 
-### [ray-x/lsp_signature.nvim]()
+### [ray-x/lsp_signature.nvim](https://github.com/ray-x/lsp_signature.nvim)
 - 挿入モード時に関数引数のヘルプを入力に合わせながら表示する。
 
-### [RRethy/vim-illuminate]()
+### [RRethy/vim-illuminate](https://github.com/RRethy/vim-illuminate)
 - 同じ変数をハイライトする。
 
-### [akinsho/toggleterm.nvim]()
-### [smoka7/hop.nvim]()
-### [kylechui/nvim-surround]()
-### [windwp/nvim-autopairs]()
-### [lewis6991/gitsigns.nvim]()
-### [nvim-lualine/lualine.nvim]()
-### [nvim-tree/nvim-web-devicons]()
-### [folke/todo-comments.nvim]()
-### [echasnovski/mini.indentscope]()
-### [b0o/incline.nvim]()
-### [echasnovski/mini.splitjoin]()
-### [windwp/nvim-autopairs]()
-### [folke/trouble.nvim]()
+### [akinsho/toggleterm.nvim](https://github.com/akinsho/toggleterm.nvim)
+- ターミナルを自分好みに表示させる。
+- tig をフロートウィンドウで表示させるために使用している。
+
+### [smoka7/hop.nvim](https://github.com/smoka7/hop.nvim)
+- easy-motion の nvim/lua 版。
+- vimium の f 相当のことがやりたかったので入れている。
+- 本家 [hadronized/hop.nvim](https://github.com/hadronized/hop.nvim) を引き継いだ fork 版。
+
+### [kylechui/nvim-surround](https://github.com/kylechui/nvim-surround)
+- 文字列を任意の char で囲みやすくする。
+
+### [windwp/nvim-autopairs](https://github.com/windwp/nvim-autopairs)
+- 括弧などを入力すると自動で閉じ括弧まで入力してくれる。
+
+### [lewis6991/gitsigns.nvim](https://github.com/lewis6991/gitsigns.nvim)
+- git status をエディタのサイドバーに表示してくれる（追加・変更・削除を色別で）。
+
+### [nvim-lualine/lualine.nvim](https://github.com/nvim-lualine/lualine.nvim)
+- ステータスラインをいじりやすくする。デフォルトで git branch, diagnostics 結果など表示してくれる。
+
+### [nvim-tree/nvim-web-devicons](https://github.com/nvim-tree/nvim-web-devicons)
+- アイコン表示。nvim-lualine が依存している。
+
+### [folke/todo-comments.nvim](https://github.com/folke/todo-comments.nvim)
+- TODO, HACK, BUG などをハイライトしてくれる。
+
+### [echasnovski/mini.indentscope](https://github.com/echasnovski/mini.indentscope)
+- インデントスコープ（括弧等の対応範囲）を表示してくれる。
+
+### [b0o/incline.nvim](https://github.com/b0o/incline.nvim)
+- laststatus=3 を設定し、ステータスラインを1つにまとめた場合に、各画面にファイル名を表示してくれる。
+
+### [echasnovski/mini.splitjoin](https://github.com/echasnovski/mini.splitjoin)
+- 
+
+
+### [windwp/nvim-autopairs](https://github.com/windwp/nvim-autopairs)
+### [folke/trouble.nvim](https://github.com/folke/trouble.nvim)
 
 
 

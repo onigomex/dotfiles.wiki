@@ -73,7 +73,7 @@
 ### [williamboman/mason.nvim](https://github.com/williamboman/mason.nvim)
 - LS, debugger, formatter, linter 等のインストーラー、PATH も通してくれる（手動でインストールするのは大変なので）。
 
-### [williamboman/mason-lspconfig.nvim]()
+### [williamboman/mason-lspconfig.nvim](https://github.com/williamboman/mason-lspconfig.nvim)
 - mason.nvim（インストール） と nvim-lspconfig（設定）の橋渡し役で、インストールした LS の設定を自動セットアップする。
 
 ### [nvimtools/none-ls.nvim]()

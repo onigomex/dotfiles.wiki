@@ -25,6 +25,7 @@
     - [x] b0o/incline.nvim
 - utils
     - [x] echasnovski/mini.splitjoin
+    - [x] subnut/nvim-ghost.nvim 
 - lsp
     - [x] neovim/nvim-lspconfig
     - [x] williamboman/mason.nvim
@@ -124,7 +125,6 @@
 - 括弧などを入力すると自動で閉じ括弧まで入力してくれる。
 - lsp オートコンプリートの項目を選択し、enter 押下時に括弧を自動挿入させるためにも活用している（デフォルトでは自動挿入されないため）。
 
-
 ### [lewis6991/gitsigns.nvim](https://github.com/lewis6991/gitsigns.nvim)
 - git status をエディタのサイドバーに表示してくれる（追加・変更・削除を色別で）。
 
@@ -148,6 +148,9 @@
 
 ### [folke/trouble.nvim](https://github.com/folke/trouble.nvim)
 - diagnostics 診断結果や、TODO などをまとめて表示することができる。主に後者を一括で確認するために使用している。
+
+### [subnut/nvim-ghost.nvim](https://github.com/subnut/nvim-ghost.nvim)
+- ブラウザの textarea と手元の vim を同期させ、vim で文字入力することができる。
 
 
 

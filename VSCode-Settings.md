@@ -1,4 +1,7 @@
 ## settings
+1. Open command palette(Cmd + Shift + P)
+1. settings
+
 <details>
 <summary>.vscode/settings.json</summary>
 
@@ -56,6 +59,9 @@
 
 
 ## keybinding
+1. Open command palette(Cmd + Shift + P)
+1. keyboard
+
 <details>
 <summary>.vscode/keybinding.json</summary>
 
@@ -182,6 +188,9 @@
 
 
 ## extensions
+1. Extensions メニュー
+1. 歯車 > Copy Extension ID
+
 <details>
 <summary>.vscode/extensions.json</summary>
 
@@ -210,7 +219,7 @@ echo '  ]\n}';
     "ms-toolsai.vscode-jupyter-cell-tags",
     "ms-toolsai.vscode-jupyter-slideshow",
     "ms-vscode-remote.remote-containers",
-    "vscodevim.vim",
+    "asvetliakov.vscode-neovim",
   ]
 }
 ```

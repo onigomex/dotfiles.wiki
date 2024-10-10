@@ -235,3 +235,4 @@ echo '  ]\n}';
 - [VSCodeでNERDTreeの操作を再現 - Qiita](https://qiita.com/Kyou13/items/d3dffecbba5b89e8b771)
 - [VimmerのVimmerによるVimmerのためのVSCode環境構築(Part1) – Freaky Engineer Notes](https://fe-notes.work/posts/20200708_vsvim01/)
 - [VSCodeでいい感じにVimを使うための設定 (Windows) │ wonwon eater](https://wonwon-eater.com/vscode-vim/)
+- [VSCode VimからVSCode Neovimに移行した](https://zenn.dev/yubrot/articles/1bf4b8d79d7cae)

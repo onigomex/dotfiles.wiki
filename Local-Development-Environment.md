@@ -12,6 +12,8 @@
 - docker
     - colima start
     - docker ps -a
+    - TODO: colima, finch, docker の整理、dotfiles の docker にも記載しておく。すぐに忘れるので。ここへのリンクでも良い。
+    - ref. [Docker on Lima なツールを色々試してみた - freee Developers Hub](https://developers.freee.co.jp/entry/freee-docker-desktop-alternative)
 - mise
     - python, venv 自動切り替え => rye 使ってても lsp で補完や定義ジャンプするなら activate をする必要はあるので。そうしないと参照が効かない。
 - devbox

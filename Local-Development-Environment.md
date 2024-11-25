@@ -10,6 +10,8 @@
 
 ## todo
 - docker
+    - colima start
+    - docker ps -a
 - mise
     - python, venv 自動切り替え => rye 使ってても lsp で補完や定義ジャンプするなら activate をする必要はあるので。そうしないと参照が効かない。
 - devbox

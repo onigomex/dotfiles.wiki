@@ -3,22 +3,6 @@
 1. [Installation](https://github.com/onigomex/dotfiles?tab=readme-ov-file#installation)
 
 
-### for WORK
-1. [Setup](https://github.com/onigomex/dotfiles?tab=readme-ov-file#setup)
-1. [Configuration](https://github.com/onigomex/dotfiles?tab=readme-ov-file#configuration)
-    ```
-    # roles/git
-    % export GIT_USERNAME=foo
-    % export GIT_EMAIL=bar@baz.com
-    ```
-1. [Installation](https://github.com/onigomex/dotfiles?tab=readme-ov-file#installation)
-    ```
-    % export DOTF_ROLES_FILE=roles.work.lst
-    % curl -fsSL https://raw.githubusercontent.com/onigomex/dotfiles/HEAD/install.sh | zsh
-    ```
-
-
-
 ## インストール後設定
 - [macos](https://github.com/onigomex/dotfiles/tree/main/roles/macos)
 - [Hammerspoon](https://github.com/onigomex/dotfiles/tree/main/roles/hammerspoon)

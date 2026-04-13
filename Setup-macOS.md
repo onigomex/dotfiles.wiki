@@ -4,17 +4,16 @@
 
 
 ## インストール後設定
-- [macos](https://github.com/onigomex/dotfiles/tree/main/roles/macos)
-- [Hammerspoon](https://github.com/onigomex/dotfiles/tree/main/roles/hammerspoon)
-- [Google Japanese IME](https://github.com/onigomex/dotfiles/tree/main/roles/google-japanese-ime)
-- [Google Chrome](https://github.com/onigomex/dotfiles/tree/main/roles/google-chrome)
-- [Maccy](https://github.com/onigomex/dotfiles/tree/main/roles/maccy)
-- [Vim](https://github.com/onigomex/dotfiles/tree/main/roles/vim)
-- [tmux](https://github.com/onigomex/dotfiles/tree/main/roles/tmux)
-- [vscode](https://github.com/onigomex/dotfiles/tree/main/roles/vscode)
-- [gh](https://github.com/onigomex/dotfiles/tree/main/roles/gh)
-- [cheat](https://github.com/onigomex/dotfiles/tree/main/roles/cheat)
-
+- [macos](https://github.com/onigomex/dotfiles/tree/main/roles/macos): OS 設定
+- [Hammerspoon](https://github.com/onigomex/dotfiles/tree/main/roles/hammerspoon): 起動して自動起動設定、自動電源OFFを無効化
+- [Google Japanese IME](https://github.com/onigomex/dotfiles/tree/main/roles/google-japanese-ime): Google 日本語入力を使用するよう設定
+- [Google Chrome](https://github.com/onigomex/dotfiles/tree/main/roles/google-chrome): メインブラウザ設定、1Password 使用設定
+- [Maccy](https://github.com/onigomex/dotfiles/tree/main/roles/maccy): 起動して自動起動設定、基本設定
+- [Neovim](https://github.com/onigomex/dotfiles/tree/main/roles/nvim): 起動して `:Lazy` で、プラグインをインストール
+- [tmux](https://github.com/onigomex/dotfiles/tree/main/roles/tmux): 起動して `Ctrl+b, i` で、プラグインをインストール
+- [vscode](https://github.com/onigomex/dotfiles/tree/main/roles/vscode): GitHub アカウントでログイン
+- [gh](https://github.com/onigomex/dotfiles/tree/main/roles/gh): GitHub アカウントでログイン
+- [cheat](https://github.com/onigomex/dotfiles/tree/main/roles/cheat): 基本設定
 
 
 ## iCloud

@@ -3,6 +3,6 @@
 1. [Setup macOS](https://github.com/onigomex/dotfiles/wiki/Setup-macOS)
 
 ### Other setups
-- [Local Development Environment](https://github.com/onigomex/dotfiles/wiki/Local-Development-Environment)
 - [Vim Settings](https://github.com/onigomex/dotfiles/wiki/Vim-Settings)
 - [Chrome Extensions](https://github.com/onigomex/dotfiles/wiki/Chrome-Extensions)
+- [Local Development Environment](https://github.com/onigomex/dotfiles/wiki/Local-Development-Environment)

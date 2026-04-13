@@ -10,7 +10,7 @@
 - [Google Chrome](https://github.com/onigomex/dotfiles/tree/main/roles/google-chrome): メインブラウザ設定、1Password 使用設定
 - [Maccy](https://github.com/onigomex/dotfiles/tree/main/roles/maccy): 起動して自動起動設定、基本設定
 - [Neovim](https://github.com/onigomex/dotfiles/tree/main/roles/nvim): 起動して `:Lazy` で、プラグインをインストール
-- [tmux](https://github.com/onigomex/dotfiles/tree/main/roles/tmux): 起動して `Ctrl+b, i` で、プラグインをインストール
+- [tmux](https://github.com/onigomex/dotfiles/tree/main/roles/tmux): 起動して `Ctrl+b, I` で、プラグインをインストール
 - [vscode](https://github.com/onigomex/dotfiles/tree/main/roles/vscode): GitHub アカウントでログイン
 - [gh](https://github.com/onigomex/dotfiles/tree/main/roles/gh): GitHub アカウントでログイン
 - [cheat](https://github.com/onigomex/dotfiles/tree/main/roles/cheat): 基本設定

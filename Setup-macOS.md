@@ -1,7 +1,16 @@
 ## インストール
 1. [Setup](https://github.com/onigomex/dotfiles?tab=readme-ov-file#setup)
 1. [Installation](https://github.com/onigomex/dotfiles?tab=readme-ov-file#installation)
-
+    ```
+    curl -s \
+      https://raw.githubusercontent.com/onigomex/dotfiles/refs/heads/main/roles.lst \
+      https://raw.githubusercontent.com/onigomex/dotfiles/refs/heads/main/roles.dev.lst \
+      https://raw.githubusercontent.com/onigomex/dotfiles/refs/heads/main/roles.etc.lst \
+      --output - > roles.lst
+    
+    export DOTF_ROLES_FILE=`pwd`/roles.lst
+    curl -fsSL https://raw.githubusercontent.com/onigomex/dotfiles/HEAD/install | zsh
+    ```
 
 ## インストール後設定
 - [macos](https://github.com/onigomex/dotfiles/tree/main/roles/macos): OS 設定

@@ -14,6 +14,7 @@
 
 ## インストール後設定
 - [macos](https://github.com/onigomex/dotfiles/tree/main/roles/macos): OS 設定
+- ディスプレイ: スペースを拡大、配置
 - [Hammerspoon](https://github.com/onigomex/dotfiles/tree/main/roles/hammerspoon): 起動して自動起動設定、自動電源OFFを無効化
 - [Google Japanese IME](https://github.com/onigomex/dotfiles/tree/main/roles/google-japanese-ime): Google 日本語入力を使用するよう設定
 - [Google Chrome](https://github.com/onigomex/dotfiles/tree/main/roles/google-chrome): メインブラウザ設定、1Password 使用設定

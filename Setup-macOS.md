@@ -22,6 +22,11 @@
 - [Neovim](https://github.com/onigomex/dotfiles/tree/main/roles/nvim): 起動して `:Lazy` で、プラグインをインストール
 - [tmux](https://github.com/onigomex/dotfiles/tree/main/roles/tmux): 起動して `Ctrl+b, I` で、プラグインをインストール
 - [vscode](https://github.com/onigomex/dotfiles/tree/main/roles/vscode): GitHub アカウントでログイン
+- [git](https://github.com/onigomex/dotfiles/tree/main/roles/git): git {user.name,email} を設定
+    ```
+    git config --global user.name "onigomex"
+    git config --global user.email "onigomex+github@gmail.com"
+    ```
 - [ssh](https://github.com/onigomex/dotfiles/tree/main/roles/ssh): 秘密鍵を 1Password からダウンロードして所定の場所に配置する
 - [gh](https://github.com/onigomex/dotfiles/tree/main/roles/gh): GitHub アカウントでログイン
 - [cheat](https://github.com/onigomex/dotfiles/tree/main/roles/cheat): 基本設定

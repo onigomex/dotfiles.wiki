@@ -3,7 +3,6 @@
 1. [Installation](https://github.com/onigomex/dotfiles?tab=readme-ov-file#installation)
     ```
     curl -s \
-      https://raw.githubusercontent.com/onigomex/dotfiles/refs/heads/main/roles.lst \
       https://raw.githubusercontent.com/onigomex/dotfiles/refs/heads/main/roles.dev.lst \
       https://raw.githubusercontent.com/onigomex/dotfiles/refs/heads/main/roles.etc.lst \
       --output - > roles.lst
@@ -24,8 +23,9 @@
 - [vscode](https://github.com/onigomex/dotfiles/tree/main/roles/vscode): GitHub アカウントでログイン
 - [git](https://github.com/onigomex/dotfiles/tree/main/roles/git): git {user.name,email} を設定
     ```
-    git config --global user.name "onigomex"
-    git config --global user.email "onigomex+github@gmail.com"
+    export GIT_USERNAME=onigomex
+    export GIT_EMAIL=onigomex+github@gmail.com
+    make install ROLE=git
     ```
 - [ssh](https://github.com/onigomex/dotfiles/tree/main/roles/ssh): 秘密鍵を 1Password からダウンロードして所定の場所に配置する
 - [gh](https://github.com/onigomex/dotfiles/tree/main/roles/gh): GitHub アカウントでログイン

@@ -1,15 +1,7 @@
 ## インストール
 1. [Setup](https://github.com/onigomex/dotfiles?tab=readme-ov-file#setup)
 1. [Installation](https://github.com/onigomex/dotfiles?tab=readme-ov-file#installation)
-    ```
-    curl -s \
-      https://raw.githubusercontent.com/onigomex/dotfiles/refs/heads/main/roles.dev.lst \
-      https://raw.githubusercontent.com/onigomex/dotfiles/refs/heads/main/roles.etc.lst \
-      --output - > roles.lst
-    
-    export DOTF_ROLES_FILE=`pwd`/roles.lst
-    curl -fsSL https://raw.githubusercontent.com/onigomex/dotfiles/HEAD/install | zsh
-    ```
+
 
 ## インストール後設定
 - [macos](https://github.com/onigomex/dotfiles/tree/main/roles/macos): OS 設定
@@ -21,12 +13,7 @@
 - [Neovim](https://github.com/onigomex/dotfiles/tree/main/roles/nvim): 起動して `:Lazy` で、プラグインをインストール
 - [tmux](https://github.com/onigomex/dotfiles/tree/main/roles/tmux): 起動して `Ctrl+b, I` で、プラグインをインストール
 - [vscode](https://github.com/onigomex/dotfiles/tree/main/roles/vscode): GitHub アカウントでログイン
-- [git](https://github.com/onigomex/dotfiles/tree/main/roles/git): git {user.name,email} を設定
-    ```
-    export GIT_USERNAME=onigomex
-    export GIT_EMAIL=onigomex+github@gmail.com
-    make install ROLE=git
-    ```
+- [git](https://github.com/onigomex/dotfiles/tree/main/roles/git#example): git {user.name,email} を設定
 - [ssh](https://github.com/onigomex/dotfiles/tree/main/roles/ssh): 秘密鍵を 1Password からダウンロードして所定の場所に配置する
 - [gh](https://github.com/onigomex/dotfiles/tree/main/roles/gh): GitHub アカウントでログイン
 - [cheat](https://github.com/onigomex/dotfiles/tree/main/roles/cheat): 基本設定
